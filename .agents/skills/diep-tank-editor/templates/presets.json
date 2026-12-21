@@ -1,0 +1,45 @@
+{
+  "author": "mstjk",
+  "description": "diep.io Tank Editor 크기(size) 및 퀄리티(quality) 표준 프리셋 정의",
+  "defaults": {
+    "size": "medium",
+    "quality": "medium"
+  },
+  "size": {
+    "small": {
+      "scale": 0.65,
+      "recommended_radius": 95,
+      "summary": "일반 탱크와 비슷한 아담한 크기"
+    },
+    "medium": {
+      "scale": 1.0,
+      "recommended_radius": 145,
+      "summary": "기본값. 테두리(7.5)와 디테일 균형이 가장 안정적인 표준 크기"
+    },
+    "big": {
+      "scale": 1.5,
+      "recommended_radius": 220,
+      "summary": "큼직한 전시용/강조용 크기. 테두리가 상대적으로 얇아져 세부 표현이 또렷함"
+    }
+  },
+  "quality": {
+    "datasaving": {
+      "max_total": 28,
+      "max_body_shapes": 14,
+      "max_barrels": 14,
+      "summary": "부품 수를 28조각 이하로 줄여 JSON 용량과 렉을 최소화하는 가벼운 모드"
+    },
+    "medium": {
+      "max_total": 48,
+      "max_body_shapes": 24,
+      "max_barrels": 24,
+      "summary": "기본값. 48조각 이하로 용량과 표현력의 균형을 맞춘 표준 모드"
+    },
+    "advanced": {
+      "max_total": 64,
+      "max_body_shapes": 32,
+      "max_barrels": 32,
+      "summary": "도형 32 + 포신 32 한계치까지 활용해 미세 디테일을 최대한 구현하는 고퀄리티 모드"
+    }
+  }
+}

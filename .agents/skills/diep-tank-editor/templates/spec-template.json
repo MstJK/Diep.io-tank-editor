@@ -1,0 +1,48 @@
+{
+  "pack_name": "my-tank",
+  "author": "mstjk",
+  "tank_id": 100001,
+  "tank_name": "my-tank",
+  "size": "medium",
+  "quality": "medium",
+  "upright": true,
+  "playable_gun": "hidden",
+  "body": {
+    "sides": 0,
+    "size": 24,
+    "color": "#444444"
+  },
+  "layers": [
+    {
+      "kind": "circle",
+      "name": "Base Silhouette",
+      "group": "base",
+      "x": 0,
+      "y": 0,
+      "r": 120,
+      "color": "#e5e5e5"
+    },
+    {
+      "kind": "circle",
+      "name": "Eye",
+      "group": "face",
+      "x": -30,
+      "y": -15,
+      "r": 12,
+      "color": "#222222",
+      "mirror_x": true
+    },
+    {
+      "kind": "segment",
+      "name": "Mouth",
+      "group": "face",
+      "x1": -24,
+      "y1": 28,
+      "x2": 24,
+      "y2": 28,
+      "w1": 4,
+      "w2": 4,
+      "color": "#222222"
+    }
+  ]
+}
