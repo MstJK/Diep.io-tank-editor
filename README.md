@@ -1,6 +1,6 @@
 # diep.io Tank Editor AI Skill
 
-Author / Co-Author: `mstjk`
+`mstjk`
 
 An Agent Skill that enables AI assistants to design, build, validate, and visually preview custom `diep.io` Tank Editor blueprints (official Custom Sandbox v3 JSON pack format) from an uploaded image or character prompt.
 
